@@ -1,12 +1,20 @@
 cff-version: 1.2.0
-message: "Please cite the associated manuscript and this software archive."
+message: "If you use this software, cite this software record and the companion P4 derived-data record; cite the upstream OpenBMI resource for the source data."
 title: "P4 analysis software and reproducibility tools"
 type: software
 version: 1.0.2
 date-released: 2026-12-03
+doi: 10.5281/zenodo.24834663
+url: https://doi.org/10.5281/zenodo.24834663
+repository-code: https://github.com/Qussai-BME/P4-OpenBMI-Research
 license: Apache-2.0
 authors:
   - family-names: Adlbi
     given-names: Qussai
-    orcid: "https://orcid.org/0009-0000-7667-1992"
-keywords: [EEG, motor imagery, cross-subject validation, reproducibility]
+    orcid: https://orcid.org/0009-0000-7667-1992
+keywords:
+  - EEG
+  - motor imagery
+  - cross-subject validation
+  - leave-one-subject-out
+  - reproducibility
