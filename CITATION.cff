@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript and this software archive."
+title: "P4 analysis software and reproducibility tools"
+type: software
+version: 1.0.2
+date-released: 2026-12-03
+license: Apache-2.0
+authors:
+  - family-names: Adlbi
+    given-names: Qussai
+    orcid: "https://orcid.org/0009-0000-7667-1992"
+keywords: [EEG, motor imagery, cross-subject validation, reproducibility]

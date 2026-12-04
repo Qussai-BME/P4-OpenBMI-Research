@@ -1,0 +1,27 @@
+{
+  "title": "P4 analysis software and reproducibility tools",
+  "upload_type": "software",
+  "description": "Version 1.0.2. Source code and pinned environment for the companion P4 manuscript. Requires a separate derived-data archive; no raw recordings or derived data are included. Reproduction scope is stated in README.md. This software release documents the companion P4 derived-data archive version 1.0.2.",
+  "creators": [
+    {
+      "name": "Adlbi, Qussai",
+      "affiliation": "Al-Andalus University for Medical Sciences; Pázmány Péter Catholic University",
+      "orcid": "0009-0000-7667-1992"
+    }
+  ],
+  "keywords": [
+    "EEG",
+    "motor imagery",
+    "cross-subject validation",
+    "reproducibility"
+  ],
+  "license": "Apache-2.0",
+  "version": "1.0.2",
+  "related_identifiers": [
+    {
+      "identifier": "10.82901/nemar.nm000338",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}
