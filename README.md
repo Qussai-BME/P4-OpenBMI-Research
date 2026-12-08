@@ -6,6 +6,8 @@
 
 [![License: Apache-2.0](https://img.shields.io/badge/Code%20License-Apache--2.0-blue.svg)](LICENSE)
 
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/qussai-bme/p4-openbmi-research?utm_source=readme&utm_medium=badge)
+
 </div>
 
 ## Part of the Human Motor Intelligence (HMI) Research Programme
